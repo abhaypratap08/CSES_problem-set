@@ -1,6 +1,5 @@
 # Rising Coder — Dynamic Programming Question Set
 
-
 ## AtCoder
 
 | # | Problem | Link |
@@ -61,12 +60,12 @@
 | 21 | Print LCS | [Solve](https://www.geeksforgeeks.org/?s=Print%20Longest%20Common%20Subsequence) |
 | 22 | Matrix Chain Multiplication | [Solve](https://www.geeksforgeeks.org/?s=Matrix%20Chain%20Multiplication) |
 | 23 | Longest Common Substring | [Solve](https://www.geeksforgeeks.org/?s=Longest%20Common%20Substring) |
-| 21 | Minimum number of deletions and insertions | [Solve](https://www.geeksforgeeks.org/problems/minimum-number-of-deletions-and-insertions0209/1) |
-| 22 | Minimum Cost Path | [Solve](https://www.geeksforgeeks.org/problems/minimum-cost-path3833/1) |
-| 23 | Minimum Deletions to Make Sequence Sorted | [Solve](https://www.geeksforgeeks.org/?s=Minimum%20Deletions%20to%20Make%20Sequence%20Sorted) |
-| 24 | Maximum Sum Increasing Subsequence | [Solve](https://www.geeksforgeeks.org/?s=Maximum%20Sum%20Increasing%20Subsequence) |
-| 25 | Print LIS | [Solve](https://www.geeksforgeeks.org/?s=Print%20Longest%20Increasing%20Subsequence) |
-| 26 | Longest Bitonic Subsequence | [Solve](https://www.geeksforgeeks.org/?s=Longest%20Bitonic%20Subsequence) |
+| 24 | Minimum Number of Deletions and Insertions | [Solve](https://www.geeksforgeeks.org/problems/minimum-number-of-deletions-and-insertions0209/1) |
+| 25 | Minimum Cost Path | [Solve](https://www.geeksforgeeks.org/problems/minimum-cost-path3833/1) |
+| 26 | Minimum Deletions to Make Sequence Sorted | [Solve](https://www.geeksforgeeks.org/?s=Minimum%20Deletions%20to%20Make%20Sequence%20Sorted) |
+| 27 | Maximum Sum Increasing Subsequence | [Solve](https://www.geeksforgeeks.org/?s=Maximum%20Sum%20Increasing%20Subsequence) |
+| 28 | Print LIS | [Solve](https://www.geeksforgeeks.org/?s=Print%20Longest%20Increasing%20Subsequence) |
+| 29 | Longest Bitonic Subsequence | [Solve](https://www.geeksforgeeks.org/?s=Longest%20Bitonic%20Subsequence) |
 
 ## HackerRank
 
@@ -132,4 +131,56 @@
 | 52 | Word Break II (140) | [Solve](https://leetcode.com/problems/word-break-ii/) |
 | 53 | Longest String Chain (1048) | [Solve](https://leetcode.com/problems/longest-string-chain/) |
 
-## 
+---
+
+# Pattern-wise DP Revision Index
+
+The problems below are grouped by pattern. Some are already listed above; they are referenced here for easier revision and are not duplicated in the original platform lists.
+
+## 1. Longest Common Subsequence (LCS) Family
+
+| Problem | Link |
+|---|---|
+| Longest Common Subsequence (1143) | [Solve](https://leetcode.com/problems/longest-common-subsequence/) |
+| Uncrossed Lines (1035) | [Solve](https://leetcode.com/problems/uncrossed-lines/) |
+| Longest Repeating Subsequence | [Solve](https://www.geeksforgeeks.org/problems/longest-repeating-subsequence/1) |
+| Longest Common Substring | [Solve](https://www.geeksforgeeks.org/?s=Longest%20Common%20Substring) |
+| Print LCS | [Solve](https://www.geeksforgeeks.org/?s=Print%20Longest%20Common%20Subsequence) |
+| Shortest Common Supersequence (1092) | [Solve](https://leetcode.com/problems/shortest-common-supersequence/) |
+| Edit Distance (72) | [Solve](https://leetcode.com/problems/edit-distance/) |
+
+## 2. Matrix Chain Multiplication (MCM) / Interval DP Family
+
+| Problem | Link |
+|---|---|
+| Matrix Chain Multiplication | [Solve](https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1) |
+| Burst Balloons (312) | [Solve](https://leetcode.com/problems/burst-balloons/) |
+| Minimum Cost to Cut a Stick (1547) | [Solve](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) |
+| Strange Printer (664) | [Solve](https://leetcode.com/problems/strange-printer/) |
+| Remove Boxes (546) | [Solve](https://leetcode.com/problems/remove-boxes/) |
+
+## 3. LIS–LDS Family
+
+| Problem | Link |
+|---|---|
+| Longest Increasing Subsequence (300) | [Solve](https://leetcode.com/problems/longest-increasing-subsequence/) |
+| Number of Longest Increasing Subsequence (673) | [Solve](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) |
+| Print Longest Increasing Subsequence | [Solve](https://www.geeksforgeeks.org/?s=Print%20Longest%20Increasing%20Subsequence) |
+| Maximum Sum Increasing Subsequence | [Solve](https://www.geeksforgeeks.org/?s=Maximum%20Sum%20Increasing%20Subsequence) |
+| Longest Decreasing Subsequence | [Solve](https://www.geeksforgeeks.org/?s=Longest%20Decreasing%20Subsequence) |
+| Longest Bitonic Subsequence | [Solve](https://www.geeksforgeeks.org/problems/longest-bitonic-subsequence/1) |
+| Largest Divisible Subset (368) | [Solve](https://leetcode.com/problems/largest-divisible-subset/) |
+| Longest Mountain in Array (845) | [Solve](https://leetcode.com/problems/longest-mountain-in-array/) |
+
+## 4. Partition DP Family
+
+| Problem | Link |
+|---|---|
+| Palindrome Partitioning II (132) | [Solve](https://leetcode.com/problems/palindrome-partitioning-ii/) |
+| Partition Equal Subset Sum (416) | [Solve](https://leetcode.com/problems/partition-equal-subset-sum/) |
+| Minimum Sum Partition | [Solve](https://www.geeksforgeeks.org/?s=Minimum%20Sum%20Partition) |
+| Split Array Largest Sum (410) | [Solve](https://leetcode.com/problems/split-array-largest-sum/) |
+| Partition to K Equal Sum Subsets (698) | [Solve](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) |
+| Palindrome Partitioning III (1278) | [Solve](https://leetcode.com/problems/palindrome-partitioning-iii/) |
+| Minimum Difficulty of a Job Schedule (1335) | [Solve](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) |
+| Minimum Cost to Cut a Stick (1547) | [Solve](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) |
